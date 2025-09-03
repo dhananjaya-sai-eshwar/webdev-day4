@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Me - Interactive Portfolio">
+  <title>About | Dhananjaya</title>
+  <link rel="icon" href="images/favicon.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo" aria-label="Site Logo">Dhananjaya</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="nav-link" title="Home">Home</a></li>
+        <li><a href="about.html" class="nav-link" title="About">About</a></li>
+        <li><a href="contact.html" class="nav-link" title="Contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeToggle" aria-label="Toggle theme">🌚</button>
+    <div id="clock" aria-label="Current time"></div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>About Me</h1>
+      <figure>
+        <img src="images/ai image.png" alt="Profile Photo" width="150">
+        <figcaption>Dhananjaya Sai Eshwar</figcaption>
+      </figure>
+      <p>Hi! I am a web developer passionate about building interactive experiences.</p>
+    </section>
+
+    <section class="card">
+      <h2>Skills</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Skill</th>
+            <th>Level</th>
+            <th>Progress</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML</td>
+            <td>Advanced</td>
+            <td>
+              <div class="progress-bar" data-progress="90">
+                <div class="progress-fill"></div>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Advanced</td>
+            <td>
+              <div class="progress-bar" data-progress="70">
+                <div class="progress-fill"></div>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Intermediate</td>
+            <td>
+              <div class="progress-bar" data-progress="50">
+                <div class="progress-fill"></div>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Dhananjaya Sai</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

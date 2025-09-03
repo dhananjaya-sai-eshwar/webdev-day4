@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive Personal Portfolio">
+  <title>Home | Dhananjaya</title>
+  <link rel="icon" href="images/favicon.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo" aria-label="Site Logo">Dhananjaya</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="nav-link" title="Home">Home</a></li>
+        <li><a href="about.html" class="nav-link" title="About">About</a></li>
+        <li><a href="contact.html" class="nav-link" title="Contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="themeToggle" aria-label="Toggle theme" title="Dark Mode">🌚</button>
+    <div id="clock" aria-label="Current time"></div>
+  </header>
+
+  <main>
+    <section class="greeting-section">
+      <h1 id="greeting"></h1>
+      <p>Welcome to my interactive portfolio!</p>
+    </section>
+
+    <section class="card">
+      <h2>Latest Blog</h2>
+      <div class="blog-grid">
+        <article>
+          <img src="images/html.png" alt="HTML" title="HTML">
+          <h3>HTML Blog</h3>
+          <p>This blog is about HTML.</p>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements">Read More</a>
+        </article>
+        <article>
+          <img src="images/css.png" alt="CSS" title="CSS">
+          <h3>CSS Blog</h3>
+          <p>This blog is about CSS.</p>
+          <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors">Read More</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Counter</h2>
+      <div>
+        <button id="decrement">–</button>
+        <span id="counterValue">0</span>
+        <button id="increment">+</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Select the topic</h2>
+      <button id="dropdownBtn">Menu ▼</button>
+      <ul id="dropdownMenu" class="dropdown hidden">
+        <li><a href="#">HTML</a></li>
+        <li><a href="#">CSS</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>FAQ</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">What is this site?</button>
+          <div class="faq-answer hidden">It's a demo portfolio with interactive features.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How do I contact you?</button>
+          <div class="faq-answer hidden">Use the contact form on the Contact page.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Image Slider</h2>
+      <div class="slider">
+        <button id="prevImg" aria-label="Previous image">Prev</button>
+        <img id="sliderImg" src="images/img1.jpg" alt="Slider Image" title="Portfolio Image" width="300">
+        <button id="nextImg" aria-label="Next image">Next</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Dhananjaya Sai</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
